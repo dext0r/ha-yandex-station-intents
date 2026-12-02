@@ -59,7 +59,7 @@ class Intent:
 
 class BaseConverter:
     _base_chars = ",.:"
-    _digits = "01234567890"
+    _digits = "0123456789"
 
     @classmethod
     def _convert(cls, number: int | str, from_digits: str, to_digits: str) -> str | int:
